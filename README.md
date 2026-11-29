@@ -1,5 +1,5 @@
-# Pentest Cheat Sheets
+# Cybersecurity Cheatsheets
 
-A list of useful payloads for Penetration Testing.
+A list of useful payloads for Cybersecurity
 
-- [OSCP](https://github.com/peterkhe1999/CheatSheet/tree/main/OSCP)
+- [Lorem ipsum](https://www.google.com/)
